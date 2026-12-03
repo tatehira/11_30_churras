@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#050507">
+  <meta property="og:title" content="11:30 da Noite MC — Pesquisa Oficial do Churrasco (05 e 06/12)">
+  <meta property="og:description" content="Participe da votação oficial do aniversário do Moto Clube 11:30 da Noite. Churrasco dias 05 e 06 de Dezembro.">
+  <meta property="og:image" content="./assets/logo.jpg">
+  <title>11:30 da Noite MC | Pesquisa Oficial 05 e 06/12</title>
+  <link rel="icon" type="image/jpeg" href="./assets/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="bg-backdrop" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <main class="app-shell" id="app-shell">
+    <header class="club-header">
+      <div class="logo-ring">
+        <img src="./assets/logo.jpg" alt="Logo do Moto Clube 11:30 da Noite" class="club-logo">
+      </div>
+      <div class="header-meta">
+        <span class="badge-event">CHURRASCO OFICIAL • 05 E 06 DEZ</span>
+        <h1 class="club-title">11:30 DA NOITE <span class="accent-text">MC</span></h1>
+      </div>
+    </header>
+
+    <section id="screen-intro" class="card screen is-active" aria-labelledby="intro-heading">
+      <div class="card-glow" aria-hidden="true"></div>
+      <div class="intro-tag">PESQUISA INTERNA DA DIRETORIA</div>
+      <h2 id="intro-heading" class="screen-title">Aniversário do Moto Clube</h2>
+      <p class="screen-subtitle">
+        Fala, irmandade! Estamos fechando os últimos detalhes do nosso churrascão dos dias
+        <strong>05 e 06 de Dezembro</strong>.
+      </p>
+
+      <div class="info-grid">
+        <div class="info-pill">
+          <span class="info-label">Etapas</span>
+          <strong class="info-value">12 Perguntas</strong>
+        </div>
+        <div class="info-pill">
+          <span class="info-label">Duração</span>
+          <strong class="info-value">~2 min</strong>
+        </div>
+        <div class="info-pill">
+          <span class="info-label">Data</span>
+          <strong class="info-value">05–06 DEZ</strong>
+        </div>
+      </div>
+
+      <p class="notice-text">
+        Sua opinião define o cardápio, o rolê noturno e a organização do evento. Não precisa cadastrar nada, é só votar.
+      </p>
+
+      <button type="button" id="start-btn" class="btn-primary">
+        Iniciar Pesquisa Oficial
+      </button>
+    </section>
+
+    <section id="screen-quiz" class="card screen" aria-labelledby="question-text" hidden>
+      <div class="quiz-topbar">
+        <span id="question-counter" class="counter-pill">Pergunta 1 de 12</span>
+        <span id="progress-percent" class="percent-text">8%</span>
+      </div>
+
+      <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="8" id="progress-bar-container">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+
+      <div class="question-block">
+        <p id="question-category" class="question-category">Planejamento do Aniversário</p>
+        <h2 id="question-text" class="question-title"></h2>
+      </div>
+
+      <div id="options-list" class="options-list" role="radiogroup" aria-labelledby="question-text"></div>
+
+      <div class="quiz-actions">
+        <button type="button" id="next-btn" class="btn-primary" disabled>
+          Próxima Pergunta
+        </button>
+
+        <a id="troll-audio-link" href="https://memes.casa/audios/gemido-whatsapp.mp3" class="btn-primary is-disabled" aria-disabled="true" hidden>
+          Avançar para Pergunta 6 de 12
+        </a>
+      </div>
+    </section>
+
+    <section id="screen-troll" class="card screen troll-card" aria-labelledby="troll-badge" hidden>
+      <div id="troll-badge" class="troll-badge">PEGADINHA DO 11:30 DA NOITE</div>
+      <div class="troll-logo-wrap">
+        <img src="./assets/logo.jpg" alt="11:30 da Noite Moto Clube" class="troll-logo">
+      </div>
+      <p class="troll-message">
+        Achou mesmo que ia responder 12 perguntas? Aqui é <strong>Moto Clube 11:30 da Noite</strong>!
+        Agora já sabe: dias <strong>05 e 06 de Dezembro</strong> tem churrasco pesado e zero frescura.
+      </p>
+
+      <div class="troll-summary" id="troll-summary"></div>
+    </section>
+
+    <footer class="club-footer">
+      <span>Moto Clube 11:30 da Noite • Edição 05 e 06 de Dezembro</span>
+    </footer>
+  </main>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
